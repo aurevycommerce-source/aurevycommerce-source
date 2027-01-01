@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/Banner.png" alt="Aurevy Commerce Banner" width="100%" />
+</p>
+
 <h1 align="center">AUREVY COMMERCE</h1>
 
 <p align="center">
@@ -12,10 +16,6 @@
   </a>
   <img src="https://img.shields.io/badge/Focus-Web%20Development-333333?style=flat-square" alt="Web Development" />
   <img src="https://img.shields.io/badge/Approach-Business%20Oriented-333333?style=flat-square" alt="Business Oriented" />
-</p>
-
-<p align="center">
-  <img src="assets/Banner.png" alt="Aurevy Commerce Banner" width="100%" />
 </p>
 
 ---
