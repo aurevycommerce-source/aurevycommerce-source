@@ -94,6 +94,41 @@ Have a project in mind or interested in working with us?
   <a href="https://github.com/aurevycommerce-source">GitHub</a>
 </p>
 
+## 07 / Co-Founders
+
+<p align="center">
+  The people behind AUREVY COMMERCE.
+  <br />
+  <sub>Two co-founders sharing a vision of building meaningful digital solutions.</sub>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/isaacFaz-tudo">
+        <img src="assets/isaac_perfil.png" alt="Isaac" width="160" />
+      </a>
+      <br />
+      <strong>Isaac</strong>
+      <br />
+      <sub>Co-Founder</sub>
+      <br /><br />
+      <a href="https://github.com/isaacFaz-tudo">GitHub Profile</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Rodrigo-Tripa">
+        <img src="assets/rodrigo_perfil.jpg" alt="Rodrigo" width="160" />
+      </a>
+      <br />
+      <strong>Rodrigo</strong>
+      <br />
+      <sub>Co-Founder</sub>
+      <br /><br />
+      <a href="https://github.com/Rodrigo-Tripa">GitHub Profile</a>
+    </td>
+  </tr>
+</table>
+
 ---
  <p align="center">
   <img src="assets/Isotipo.png" alt="Aurevy Commerce Isotype" width="115" />
